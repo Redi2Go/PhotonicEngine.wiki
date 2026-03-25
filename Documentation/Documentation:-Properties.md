@@ -1,3 +1,5 @@
+# Properties
+
 Photonics uses [shaders.properties](https://shaders.properties/current/reference/shadersproperties/overview/) to change its internal configuration.
 Most of these support the use of [preprocessor directives](https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html#preprocessor), it will be noted when a property does not allow the use of the preprocessor.
 
