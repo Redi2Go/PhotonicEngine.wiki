@@ -1,4 +1,4 @@
-# `/photonics/common/indirect_lighting.glsl` (since v0.3.2)
+# `/photonics/common/indirect_lighting.glsl` (since v0.3.1)
 
 This is the file Photonics uses to sample gi. You can replace this file to control how Photonics samples gi.
 
