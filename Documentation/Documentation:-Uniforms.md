@@ -56,6 +56,14 @@ vec3 player_pos;
 vec3 rt_pos = player_pos + rt_camera_position;
 ```
 
+## `ph_light_count`
+```glsl
+uniform int ph_light_count;
+```
+This uniform is defined by `/photonics/photonics.glsl`.
+
+The number of lights loaded in the light list.
+
 ## `left_handed`
 ```glsl
 uniform bool left_handed;
@@ -63,3 +71,22 @@ uniform bool left_handed;
 This uniform is defined by `/photonics/photonics.glsl`.
 
 `true` when the players main hand is set to their left hand.
+
+## `main_hand_has_light`
+```glsl
+uniform bool main_hand_has_light;
+```
+This uniform is defined by `/photonics/photonics.glsl`.
+
+`true` when the players main hand is holding a light.
+
+## `off_hand_has_light`
+```glsl
+uniform bool off_hand_has_light;
+```
+This uniform is defined by `/photonics/photonics.glsl`.
+
+`true` when the players offhand is holding a light.
+
+
+

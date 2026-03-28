@@ -83,6 +83,8 @@ Accepts a non-zero positive integer (defaults to `20`)
 Sets the maximum number of lights that can be sampled per fragment with basic lighting.
 This setting is analogous to 'Max Light Samples' in [rethinking voxels](https://modrinth.com/shader/rethinking-voxels).
 
+This setting has a large impact on Photonics build time.
+
 ## `photonics.restirInitialSamples` (since v0.3.1)
 Accepts a non-zero positive integer (defaults to `32`)
 
