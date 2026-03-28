@@ -1,4 +1,4 @@
-# ReSTIR Gi Modifier (since v0.3.1)
+# ReSTIR Gi Modifier (since v0.3.2)
 ### `/photonics/modifiers/restir_gi_modifier.glsl`
 
 Intercepts the value ReSTIR uses for Gi when `photonics.restirCombinedGi = true`. Disabled using `PH_RESTIR_GI_MODIFIER_DISABLED`.

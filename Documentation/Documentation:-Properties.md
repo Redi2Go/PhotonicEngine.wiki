@@ -117,7 +117,7 @@ Accepts `true` or `false` (defaults to `true`)
 
 Whether ReSTIR should use soft shadows.
 
-## `photonics.restirCombinedGi` (since v0.3.1)
+## `photonics.restirCombinedGi` (since v0.3.2)
 Accepts `true` or `false` (defaults to `false`)
 
 Whether ReSTIR should pass Gi through its denoiser. Results in much more precise Gi at the cost of noise. 
