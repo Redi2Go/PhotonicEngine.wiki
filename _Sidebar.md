@@ -6,6 +6,8 @@
    - [Provided Files](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Provided-Files)
        - [photonics.glsl](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-photonics.glsl)
        - [ph_samplers.glsl](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-ph_samplers.glsl)
+       - [handheld_lighting.glsl](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-handheld_lighting.glsl)
+       - [indirect_lighting.glsl](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-indirect_lighting.glsl)
    - [Modifiers](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Modifiers)
        - [Light Modifier](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Light-Modifier)
        - [Voxel Color Modifier](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Voxel-Color-Modifier)
