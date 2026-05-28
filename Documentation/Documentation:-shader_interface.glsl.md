@@ -23,7 +23,7 @@ void load_fragment_variables(
 
 Used by Photonics to obtain data of the current fragment.
 
-For more information see How to adapt your Shaderpack.
+For more information see [How to adapt your Shaderpack](https://github.com/Redi2Go/PhotonicEngine/wiki/How-to-adapt-your-Shaderpack).
 
 ### `sun_direction` (since v0.3.0)
 ```glsl
