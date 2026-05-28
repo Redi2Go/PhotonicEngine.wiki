@@ -3,6 +3,10 @@
    - [Properties](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Properties)
    - [Macros](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Macros)
    - [Uniforms](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Uniforms)
+   - [ph_lights.json](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-ph_lights.json)
+   - [Interface]
+       - [write_indirect.glsl](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-write_indirect.glsl)
+       - [shader_interface.glsl](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-shader_interface.glsl)
    - [Provided Files](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Provided-Files)
        - [photonics.glsl](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-photonics.glsl)
        - [ph_samplers.glsl](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-ph_samplers.glsl)
