@@ -4,7 +4,7 @@
    - [Macros](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Macros)
    - [Uniforms](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Uniforms)
    - [ph_lights.json](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-ph_lights.json)
-   - [Interface]
+   - Interface
        - [write_indirect.glsl](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-write_indirect.glsl)
        - [shader_interface.glsl](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-shader_interface.glsl)
    - [Provided Files](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Provided-Files)
@@ -20,3 +20,4 @@
        - [Is Hand Modifier](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Is-Hand-Modifier)
        - [ReSTIR Gi Modifier](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-ReSTIR-Gi-Modifier)
        - [ReSTIR Depth Modifier](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-ReSTIR-Depth-Modifier)
+- [How to adapt your Shaderpack](https://github.com/Redi2Go/PhotonicEngine/wiki/How-to-adapt-your-Shaderpack)
