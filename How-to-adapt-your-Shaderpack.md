@@ -1,5 +1,3 @@
-# How to adapt your Shaderpack
-
 This section **will not** cover adding photonics settings to your shaderpack, and expects you have read the documentation.
 To understand what options Photonics gives you access to see [properties](https://github.com/Redi2Go/PhotonicEngine/wiki/Documentation:-Properties).
 
